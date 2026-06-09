@@ -1,0 +1,5 @@
+*.gz
+*.ubyte
+emnist_data/
+OCRproject/emnist_data/
+OCRproject/*.ubyte
